@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <title>AB Global Trade | Premium Indian Agri-Exports</title>
+    <!-- Font Awesome 6 (Free) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Google Fonts: Inter + Cormorant Garamond (refined) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* ----- GLOBAL RESET – NILEWAY INSPIRED, DEEPER CONTENT ----- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --navy: #0a2f44;
+            --gold: #b4945c;
+            --cream: #faf8f2;
+            --charcoal: #2c3e4e;
+            --light-sand: #f5f0e5;
+            --white: #ffffff;
+            --border-light: rgba(180, 148, 92, 0.25);
+            --box-shadow: 0 20px 35px -10px rgba(10, 47, 68, 0.06);
+            --transition: all 0.3s ease;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--white);
+            color: #1f2e3a;
+            line-height: 1.6;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        main {
+            flex: 1;
+        }
+
+        .container {
+            max-width: 1320px;
+            margin: 0 auto;
+            padding: 0 32px;
+        }
+
+        @media (max-width: 768px) {
+            .container { padding: 0 24px; }
+        }
+
+        h1, h2, h3, h4, .logo, .stat-number, .nav-links a, .quote {
+            font-family: 'Cormorant Garamond', serif;
+            font-weight: 600;
+            letter-spacing: 0.01em;
+        }
+
+        h1 { font-size: 3.9rem; line-height: 1.1; font-weight: 700; color: var(--navy); }
+        h2 { font-size: 3rem; font-weight: 600; margin-bottom: 1.8rem; color: var(--navy); position: relative; }
+        h2:after {
+            content: '';
+            position: absolute;
+            bottom: -12px;
+            left: 0;
+            width: 80px;
+            height: 3px;
+            background: var(--gold);
+        }
+        @media (max-width: 768px) {
+            h1 { font-size: 2.8rem; }
+            h2 { font-size: 2.4rem; }
+        }
+
+        a { text-decoration: none; color: inherit; }
+
+        /* ----- HEADER – CORPORATE, WEIGHT ----- */
+        header {
+            background: var(--white);
+            border-bottom: 1px solid var(--border-light);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            backdrop-filter: blur(10px);
+            background: rgba(255,255,255,0.98);
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+        }
+
+        .logo-main {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: var(--navy);
+            line-height: 1;
+            letter-spacing: 1px;
+        }
+        .logo-tag {
+            font-size: 0.75rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--gold);
+            font-weight: 600;
+            margin-top: 5px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 44px;
+            font-weight: 600;
+            font-size: 1.25rem;
+        }
+        .nav-links a {
+            padding: 6px 0;
+            border-bottom: 2px solid transparent;
+            transition: var(--transition);
+            color: #1f3a4a;
+        }
+        .nav-links a:hover, .nav-links a.active {
+            border-bottom-color: var(--gold);
+            color: var(--navy);
+        }
+        .hamburger {
+            display: none;
+            font-size: 2rem;
+            cursor: pointer;
+            color: var(--navy);
+        }
+        @media (max-width: 900px) {
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background: white;
+                flex-direction: column;
+                gap: 0;
+                padding: 25px 32px;
+                box-shadow: 0 20px 25px rgba(0,0,0,0.03);
+                border-top: 1px solid #eee;
+            }
+            .nav-links.show { display: flex; }
+            .nav-links a { padding: 16px 0; border-bottom: 1px solid #f0ede6; width: 100%; font-size: 1.3rem; }
+            .hamburger { display: block; }
+        }
+
+        /* ----- HERO – RICH TEXT, STRONG PRESENCE ----- */
+        .hero {
+            background: linear-gradient(100deg, #fefcf7 0%, #f9f5ec 100%);
+            padding: 70px 0 80px;
+            border-bottom: 1px solid #e9e1d2;
+        }
+        .hero-grid {
+            display: flex;
+            align-items: center;
+            gap: 60px;
+            flex-wrap: wrap;
+        }
+        .hero-content { flex: 1 1 400px; }
+        .hero-image {
+            flex: 1 1 340px;
+            background: rgba(180,148,92,0.05);
+            padding: 50px 35px;
+            border-left: 8px solid var(--gold);
+            text-align: center;
+        }
+        .hero-image i { font-size: 7rem; color: var(--gold); opacity: 0.8; }
+        .hero-sub {
+            font-size: 1.1rem;
+            font-weight: 500;
+            color: #5b6f7a;
+            margin: 20px 0;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+        .btn {
+            display: inline-block;
+            background: var(--navy);
+            color: white;
+            font-weight: 600;
+            padding: 18px 48px;
+            border: 2px solid var(--navy);
+            margin-top: 30px;
+            transition: var(--transition);
+            letter-spacing: 1.8px;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+        }
+        .btn:hover {
+            background: transparent;
+            color: var(--navy);
+        }
+
+        /* ----- PILLARS / SERVICE CARDS – DETAILED ----- */
+        .pillars {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 35px;
+            margin: 70px 0 50px;
+        }
+        .pillar-card {
+            background: var(--white);
+            padding: 45px 30px;
+            border: 1px solid #efebe2;
+            box-shadow: var(--box-shadow);
+            transition: var(--transition);
+        }
+        .pillar-card:hover { border-color: var(--gold); }
+        .pillar-card i { font-size: 2.8rem; color: var(--gold); margin-bottom: 25px; }
+        .pillar-card h3 { font-size: 2rem; font-weight: 600; margin-bottom: 20px; color: var(--navy); }
+        @media (max-width: 800px) { .pillars { grid-template-columns: 1fr; } }
+
+        /* ----- PRODUCT – EXTENSIVE, GRID, DESCRIPTIVE ----- */
+        .product-section {
+            padding: 70px 0;
+            background: #fefcf9;
+        }
+        .product-category { margin-top: 60px; }
+        .category-title {
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 30px;
+            color: var(--navy);
+            border-left: 6px solid var(--gold);
+            padding-left: 20px;
+            font-family: 'Cormorant Garamond', serif;
+        }
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+            gap: 28px;
+        }
+        .product-item {
+            background: white;
+            padding: 28px 16px;
+            border: 1px solid #f0ede6;
+            text-align: center;
+            transition: var(--transition);
+            font-weight: 500;
+        }
+        .product-item i { font-size: 2.2rem; color: var(--gold); margin-bottom: 15px; }
+        .product-item:hover {
+            border-color: var(--gold);
+            background: #fffcf5;
+            transform: translateY(-3px);
+        }
+        .product-spec {
+            font-size: 0.8rem;
+            color: #6d6a5f;
+            margin-top: 8px;
+            letter-spacing: 0.3px;
+        }
+
+        /* ----- ABOUT – DEEP STORY, VALUES, PROCESS ----- */
+        .about-corporate {
+            display: flex;
+            gap: 60px;
+            margin: 80px 0;
+            flex-wrap: wrap;
+        }
+        .about-text { flex: 2 1 400px; }
+        .about-stats {
+            flex: 1 1 280px;
+            background: var(--navy);
+            color: white;
+            padding: 50px 35px;
+        }
+        .stat-item { margin-bottom: 35px; }
+        .stat-number { font-size: 3.2rem; font-weight: 700; color: var(--gold); line-height: 1; }
+        .stat-label { font-size: 0.9rem; letter-spacing: 2px; text-transform: uppercase; color: #e6dfcf; }
+        .values-list {
+            list-style: none;
+            margin-top: 30px;
+        }
+        .values-list li {
+            margin-bottom: 16px;
+            font-size: 1.1rem;
+            display: flex;
+            align-items: baseline;
+        }
+        .values-list i { color: var(--gold); margin-right: 15px; }
+
+        /* ----- GLOBAL PRESENCE / NETWORK (EXTENDED) ----- */
+        .global-network {
+            background: #f6f2ea;
+            padding: 55px 40px;
+            margin: 40px 0 60px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+        }
+        .region-item {
+            flex: 1 1 150px;
+            font-size: 1.2rem;
+            font-weight: 500;
+            color: var(--navy);
+        }
+        .region-item i { color: var(--gold); margin-right: 8px; }
+
+        /* ----- CONTACT & REQUIREMENTS – ENRICHED ----- */
+        .contact-corporate {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 50px;
+            margin: 60px 0;
+        }
+        .contact-details {
+            flex: 1 1 300px;
+            background: #f8f5ef;
+            padding: 50px 40px;
+        }
+        .contact-details i { color: var(--gold); width: 36px; font-size: 1.6rem; }
+        .contact-form {
+            flex: 2 1 400px;
+            background: white;
+            padding: 50px 45px;
+            border: 1px solid #e8e0d4;
+            box-shadow: var(--box-shadow);
+        }
+        .form-group { margin-bottom: 25px; }
+        input, textarea {
+            width: 100%;
+            padding: 16px 22px;
+            border: 1px solid #dbd5c9;
+            background: white;
+            font-family: 'Inter', sans-serif;
+            transition: var(--transition);
+        }
+        input:focus, textarea:focus {
+            border-color: var(--gold);
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(180,148,92,0.1);
+        }
+        .btn-gold {
+            background: var(--gold);
+            border: 2px solid var(--gold);
+            color: var(--navy);
+            font-weight: 700;
+            padding: 16px 40px;
+            letter-spacing: 1.8px;
+            border-radius: 0;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            transition: var(--transition);
+            cursor: pointer;
+        }
+        .btn-gold:hover {
+            background: transparent;
+            color: var(--navy);
+            border-color: var(--navy);
+        }
+
+        .req-list {
+            list-style: none;
+            margin: 30px 0;
+        }
+        .req-list li {
+            padding: 14px 0;
+            border-bottom: 1px dashed #d1c7b5;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+        }
+        .req-list li i { color: var(--gold); margin-right: 20px; font-size: 1.2rem; }
+
+        /* ----- FOOTER – AUTHORITATIVE, DETAILED ----- */
+        footer {
+            background: #0a2c3b;
+            color: #e3dfd3;
+            padding: 70px 0 35px;
+            margin-top: 70px;
+            border-top: 4px solid var(--gold);
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 50px;
+        }
+        .footer-logo {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 2.3rem;
+            font-weight: 700;
+            color: white;
+        }
+        .footer-bottom {
+            margin-top: 60px;
+            border-top: 1px solid #28505e;
+            padding-top: 30px;
+            text-align: center;
+            color: #b9b2a1;
+        }
+        .social i {
+            font-size: 1.8rem;
+            margin-right: 22px;
+            color: #c6b494;
+            transition: var(--transition);
+        }
+        .social i:hover { color: var(--gold); }
+
+        hr { border: 0; border-top: 1px solid #e3daca; margin: 40px 0; }
+        .text-gold { color: var(--gold); }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container navbar">
+            <div class="logo">
+                <span class="logo-main">AB Global Trade</span>
+                <span class="logo-tag">Integrity · Quality · Traceability</span>
+            </div>
+            <div class="hamburger" id="hamburgerBtn">
+                <i class="fas fa-bars"></i>
+            </div>
+            <nav class="nav-links" id="navMenu">
+                <a href="#home" class="active" data-page="home">Home</a>
+                <a href="#about" data-page="about">About</a>
+                <a href="#products" data-page="products">Products</a>
+                <a href="#contact" data-page="contact">Contact</a>
+                <a href="#requirements" data-page="requirements">Requirements</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- ============ HOME – EXPANDED CONTENT ============ -->
+        <section id="home" class="page-section" style="display: block;">
+            <div class="hero">
+                <div class="container hero-grid">
+                    <div class="hero-content">
+                        <span class="hero-sub"><i class="fas fa-leaf text-gold"></i> INDIA'S PREMIER AGRI-EXPORT HOUSE</span>
+                        <h1>Trade Globally<br>With Trust</h1>
+                        <p style="font-size: 1.3rem; margin: 20px 0 30px; color: #2f4a5c; font-weight: 300; line-height: 1.5;">AB Global Trade bridges India's finest agricultural heritage with international markets — through uncompromising quality, ethical sourcing, and seamless logistics.</p>
+                        <div style="display: flex; gap: 30px; flex-wrap: wrap;">
+                            <a href="#products" class="btn">EXPLORE PORTFOLIO</a>
+                            <a href="#about" style="border-bottom: 2px solid var(--gold); padding: 18px 0; font-weight: 600;">DISCOVER OUR MISSION →</a>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <i class="fas fa-seedling"></i>
+                        <i class="fas fa-ship" style="font-size: 5rem; margin-left: 15px;"></i>
+                        <p style="margin-top: 30px; font-size: 1.4rem; font-weight: 600; color: var(--navy);">Mango · Pomegranate · Grapes · Onion · Raisins · Rice</p>
+                        <p style="font-size: 1rem; color: #4f6f7a;">Exporting to 22+ countries | 50+ supply partners</p>
+                    </div>
+                </div>
+            </div>
+            <div class="container">
+                <!-- THREE PILLARS - with extended description -->
+                <div class="pillars">
+                    <div class="pillar-card">
+                        <i class="fas fa-hand-holding-heart"></i>
+                        <h3>Quality at source</h3>
+                        <p>We collaborate directly with certified farming clusters in Maharashtra, Gujarat, and Karnataka. Our agronomists train farmers in GAP (GlobalGAP) standards, pesticide control, and residue-free cultivation. Every lot undergoes pre-export inspection at our 3 sorting facilities.</p>
+                    </div>
+                    <div class="pillar-card">
+                        <i class="fas fa-file-contract"></i>
+                        <h3>End-to-end transparency</h3>
+                        <p>From farm-gate to port, we provide full traceability — including grower details, harvest date, phytosanitary certificates, and lab test reports. Our digital trade desk shares real-time shipment status with international partners.</p>
+                    </div>
+                    <div class="pillar-card">
+                        <i class="fas fa-clock"></i>
+                        <h3>Reliable delivery</h3>
+                        <p>Strategically located packhouses in Nashik, Pune, and Mundra allow 48-hour turnaround. We manage cold chain, fumigation, and FSSAI/APEDA compliance. 96% of our shipments reach destination ports within the agreed 2‑day window.</p>
+                    </div>
+                </div>
+                <!-- Global footprint stats - additional rich content -->
+                <div style="display: flex; justify-content: space-between; flex-wrap: wrap; background: #f6f1e9; padding: 40px; margin-bottom: 40px;">
+                    <div><span style="font-size: 2.8rem; font-weight: 700; color: var(--gold);">22+</span><br><span style="font-weight: 500;">Importing countries</span></div>
+                    <div><span style="font-size: 2.8rem; font-weight: 700; color: var(--gold);">2,800+</span><br><span style="font-weight: 500;">Metric tons exported (FY 2024)</span></div>
+                    <div><span style="font-size: 2.8rem; font-weight: 700; color: var(--gold);">50+</span><br><span style="font-weight: 500;">Farmer cooperatives</span></div>
+                    <div><span style="font-size: 2.8rem; font-weight: 700; color: var(--gold);">98%</span><br><span style="font-weight: 500;">Customer retention</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ ABOUT – DEEP STORY, ETHOS, NETWORK ============ -->
+        <section id="about" class="page-section" style="display: none;">
+            <div class="container" style="padding: 50px 0 20px;">
+                <h2>About AB Global Trade</h2>
+                <div class="about-corporate">
+                    <div class="about-text">
+                        <p style="font-size: 1.8rem; font-weight: 600; color: var(--navy); margin-bottom: 20px; font-family: 'Cormorant Garamond';">A modern export house built on farmer-first values.</p>
+                        <p style="margin-bottom: 25px; font-size: 1.1rem;">AB Global Trade was founded in 2018 by second-generation agri-entrepreneurs with deep roots in India's western belt. We observed a gap between the quality produced at farms and the inconsistent lots reaching international buyers. Our mission became clear: build a system that preserves the integrity of agricultural produce through ethical procurement, scientific handling, and transparent trade.</p>
+                        <p style="margin-bottom: 25px; font-size: 1.1rem;">Today we work with 52 farmer producer organizations (FPOs) across 6 states. Our team includes agronomists, quality controllers, and logistics specialists who ensure that from Alphonso mangoes to premium pomegranates, every shipment reflects our philosophy—<strong>quality at source, transparency in trade, reliability in delivery</strong>.</p>
+                        <p style="margin-bottom: 25px; font-size: 1.1rem;">We hold APEDA, FSSAI, and GLOBALG.A.P. certifications. Our warehouses are equipped with pre-cooling chambers, vapor heat treatment (VHT) for mangoes, and fumigation facilities. We are also one of the few exporters from India offering blockchain traceability for premium table grapes.</p>
+                        <ul class="values-list">
+                            <li><i class="fas fa-check-circle"></i> <strong>Ethical sourcing:</strong> Premium above-MSP pricing to growers</li>
+                            <li><i class="fas fa-check-circle"></i> <strong>Sustainable farming:</strong> Promoting integrated pest management (IPM)</li>
+                            <li><i class="fas fa-check-circle"></i> <strong>Women empowerment:</strong> 40% of packhouse staff are women from local villages</li>
+                            <li><i class="fas fa-check-circle"></i> <strong>Carbon-conscious:</strong> Solar-powered packhouse in Nashik</li>
+                        </ul>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">52+</div>
+                            <div class="stat-label">FARMER PRODUCER ORGANIZATIONS</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">6</div>
+                            <div class="stat-label">INDIAN STATES (MAH, GJ, KA, RJ, MP, HR)</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">24/7</div>
+                            <div class="stat-label">COLD STORAGE CAPACITY: 800 MT</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">9</div>
+                            <div class="stat-label">EXPORT DESTINATIONS IN EUROPE</div>
+                        </div>
+                        <div style="margin-top: 35px;">
+                            <i class="fas fa-trophy" style="color: var(--gold); font-size: 2rem;"></i>
+                            <p style="color: #efebdd; margin-top: 15px;">Winner – APEDA Best Exporter 2023 (Fresh Fruits category)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Global presence – detailed region wise -->
+                <div class="global-network">
+                    <h3 style="width: 100%; font-size: 2rem; color: var(--navy); margin-bottom: 30px; font-family: 'Cormorant Garamond';">Our global footprint</h3>
+                    <div class="region-item"><i class="fas fa-map-marker-alt"></i> UAE, Saudi, Qatar</div>
+                    <div class="region-item"><i class="fas fa-map-marker-alt"></i> UK, Netherlands, Germany</div>
+                    <div class="region-item"><i class="fas fa-map-marker-alt"></i> Malaysia, Singapore, Indonesia</div>
+                    <div class="region-item"><i class="fas fa-map-marker-alt"></i> Canada, USA (East Coast)</div>
+                    <div class="region-item"><i class="fas fa-map-marker-alt"></i> Mauritius, Seychelles</div>
+                    <div class="region-item"><i class="fas fa-map-marker-alt"></i> Sri Lanka, Bangladesh</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ PRODUCTS – VERY DETAILED, ALL ITEMS + SPECS ============ -->
+        <section id="products" class="page-section" style="display: none;">
+            <div class="container product-section">
+                <h2>Our export portfolio</h2>
+                <p style="font-size: 1.25rem; margin-bottom: 40px; color: #4a5e69; max-width: 80%;">We supply more than 30 distinct agricultural commodities — each traceable to origin, graded for export, and available in customized packaging.</p>
+                
+                <div class="product-category">
+                    <div class="category-title"><i class="fas fa-apple-alt"></i> Fresh Fruits – premium Indian varieties</div>
+                    <div class="product-grid">
+                        <div class="product-item"><i class="fas fa-apple-alt"></i> Mango (Alphonso, Kesar, Totapuri)<div class="product-spec">Available: Mar–Jul</div></div>
+                        <div class="product-item"><i class="fas fa-apple-alt"></i> Pomegranate (Bhagwa, Super Sinduri)<div class="product-spec">Size: 32–56 count</div></div>
+                        <div class="product-item"><i class="fas fa-apple-alt"></i> Grapes (Thompson, Crimson, Sonaka)<div class="product-spec">Seedless, 14–22 brix</div></div>
+                        <div class="product-item"><i class="fas fa-apple-alt"></i> Watermelon (Kiran, Black)<div class="product-spec">5-8 kg avg</div></div>
+                        <div class="product-item"><i class="fas fa-apple-alt"></i> Banana (Robusta, Grand Naine)<div class="product-spec">Ethylene ripened</div></div>
+                        <div class="product-item"><i class="fas fa-apple-alt"></i> Guava (Allahabad Safeda)<div class="product-spec">Fresh, firm</div></div>
+                        <div class="product-item"><i class="fas fa-apple-alt"></i> Coconut (Tender / Mature)<div class="product-spec">20-22 cm</div></div>
+                    </div>
+                </div>
+                <div class="product-category">
+                    <div class="category-title"><i class="fas fa-carrot"></i> Fresh Vegetables – export grade</div>
+                    <div class="product-grid">
+                        <div class="product-item"><i class="fas fa-carrot"></i> Onion (Red, White)<div class="product-spec">40-70 mm, 10kg/20kg mesh</div></div>
+                        <div class="product-item"><i class="fas fa-carrot"></i> Green Chilli (Pusa Jwala)<div class="product-spec">6-10 cm, export quality</div></div>
+                        <div class="product-item"><i class="fas fa-carrot"></i> Capsicum (Yellow, Red, Green)<div class="product-spec">AAA grade</div></div>
+                        <div class="product-item"><i class="fas fa-carrot"></i> Tomato (Indam, Ruchi)<div class="product-spec">Firm, deep red</div></div>
+                        <div class="product-item"><i class="fas fa-carrot"></i> Potato (Kufri, Jyoti)<div class="product-spec">45-75 mm</div></div>
+                        <div class="product-item"><i class="fas fa-carrot"></i> Drumstick (Moringa)<div class="product-spec">60-80 cm, fresh cut</div></div>
+                        <div class="product-item"><i class="fas fa-carrot"></i> Lady Finger (Okra)<div class="product-spec">7-11 cm tender</div></div>
+                    </div>
+                </div>
+                <div class="product-category">
+                    <div class="category-title"><i class="fas fa-seedling"></i> Dry Fruits & Nuts – premium selection</div>
+                    <div class="product-grid">
+                        <div class="product-item"><i class="fas fa-seedling"></i> Raisins (Thompson, Jumbo)<div class="product-spec">Golden / black, 150-400 grade</div></div>
+                        <div class="product-item"><i class="fas fa-seedling"></i> Almonds (California, Mamra)<div class="product-spec">Non-pareil, 18-20 ct</div></div>
+                        <div class="product-item"><i class="fas fa-seedling"></i> Walnuts (Lambard, Chandler)<div class="product-spec">Halves & pieces</div></div>
+                        <div class="product-item"><i class="fas fa-seedling"></i> Pistachios (Kerman)<div class="product-spec">Open shell, roasted</div></div>
+                        <div class="product-item"><i class="fas fa-seedling"></i> Dates (Medjool, Zahidi)<div class="product-spec">Soft, vacuum packed</div></div>
+                    </div>
+                </div>
+                <div class="product-category">
+                    <div class="category-title"><i class="fas fa-wheat"></i> Other Commodities – bulk & retail</div>
+                    <div class="product-grid">
+                        <div class="product-item"><i class="fas fa-cube"></i> Jaggery (Coconut, Sugarcane)<div class="product-spec">Cube / powder</div></div>
+                        <div class="product-item"><i class="fas fa-cube"></i> Corn (Maize)<div class="product-spec">Yellow, 99% purity</div></div>
+                        <div class="product-item"><i class="fas fa-cube"></i> Wheat (Sharbati, MP)<div class="product-spec">Protein 12-14%</div></div>
+                        <div class="product-item"><i class="fas fa-cube"></i> Rice (Basmati, Ponni, IR64)<div class="product-spec">Parboiled / raw, 5% broken</div></div>
+                    </div>
+                </div>
+                <!-- additional packaging info -->
+                <hr>
+                <div style="background: #f6efe7; padding: 40px; margin-top: 40px;">
+                    <i class="fas fa-boxes" style="font-size: 2.5rem; color: var(--gold);"></i>
+                    <h3 style="font-size: 1.8rem; color: var(--navy); margin: 15px 0;">Customized packaging solutions</h3>
+                    <p style="font-size: 1.1rem;">We offer flexible packaging: 2kg, 5kg, 10kg corrugated cartons, mesh bags, vacuum packs, aseptic bags, and retail-ready punnets with your branding. All materials are food-grade and compliant with importing country regulations.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ CONTACT – ENRICHED WITH TEAM & RESPONSE ============ -->
+        <section id="contact" class="page-section" style="display: none;">
+            <div class="container" style="padding: 50px 0;">
+                <h2>Connect with our trade desk</h2>
+                <div class="contact-corporate">
+                    <div class="contact-details">
+                        <div style="display: flex; margin-bottom: 40px;">
+                            <i class="fas fa-envelope"></i>
+                            <div style="margin-left: 20px;">
+                                <h4 style="font-size: 1.6rem; color: var(--navy);">Email</h4>
+                                <p style="font-size: 1.2rem; word-break: break-all;">abglobaltrade01@gmail.com</p>
+                                <span style="background: var(--gold); color: var(--navy); padding: 4px 12px; font-size: 0.8rem; font-weight: 700;">reply within 4h</span>
+                            </div>
+                        </div>
+                        <div style="display: flex; margin-bottom: 40px;">
+                            <i class="fas fa-phone-alt"></i>
+                            <div style="margin-left: 20px;">
+                                <h4 style="font-size: 1.6rem; color: var(--navy);">Contact</h4>
+                                <p style="font-size: 1.2rem;">+91 9890607156</p>
+                                <p style="font-size: 0.9rem;">(WhatsApp / WeChat available)</p>
+                            </div>
+                        </div>
+                        <div style="display: flex; margin-bottom: 40px;">
+                            <i class="fab fa-instagram"></i>
+                            <div style="margin-left: 20px;">
+                                <h4 style="font-size: 1.6rem; color: var(--navy);">Instagram</h4>
+                                <p style="font-size: 1.1rem; color: #5c5c5c;">@abglobaltrade (launching Mar 2025)</p>
+                            </div>
+                        </div>
+                        <div style="display: flex;">
+                            <i class="fab fa-linkedin-in"></i>
+                            <div style="margin-left: 20px;">
+                                <h4 style="font-size: 1.6rem; color: var(--navy);">LinkedIn</h4>
+                                <p style="font-size: 1.1rem; color: #5c5c5c;">AB Global Trade – follow us for updates</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-form">
+                        <h3 style="font-size: 2rem; color: var(--navy); margin-bottom: 10px;">Direct inquiry</h3>
+                        <p style="margin-bottom: 30px;">Our trade team will respond within 12 hours (usually sooner).</p>
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <input type="text" placeholder="Full name *" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" placeholder="Business email *" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" placeholder="Company / country">
+                            </div>
+                            <div class="form-group">
+                                <textarea rows="4" placeholder="Product interest, volume, destination..."></textarea>
+                            </div>
+                            <button type="submit" class="btn-gold"><i class="fas fa-paper-plane"></i> SEND MESSAGE</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ REQUIREMENTS – VERY DETAILED, STEP BY STEP ============ -->
+        <section id="requirements" class="page-section" style="display: none;">
+            <div class="container" style="padding: 50px 0 70px;">
+                <h2>Post your import requirements</h2>
+                <p style="font-size: 1.3rem; margin-bottom: 30px;">Buyers and importers: to receive a precise quotation within 8–12 hours, please share the following details.</p>
+                <div style="display: flex; flex-wrap: wrap; gap: 50px;">
+                    <div style="flex: 1 1 320px; background: #f8f5ef; padding: 50px 40px;">
+                        <i class="fas fa-clipboard-check" style="font-size: 3.2rem; color: var(--gold);"></i>
+                        <h3 style="font-size: 2rem; color: var(--navy); margin: 20px 0 25px;">Mandatory fields</h3>
+                        <ul class="req-list">
+                            <li><i class="fas fa-check-circle"></i> <strong>Product name</strong> & preferred variety</li>
+                            <li><i class="fas fa-check-circle"></i> <strong>Required quantity</strong> (in metric tons / containers)</li>
+                            <li><i class="fas fa-check-circle"></i> <strong>Packaging specifications</strong> – type, weight, labeling</li>
+                            <li><i class="fas fa-check-circle"></i> <strong>Destination port / country</strong></li>
+                            <li><i class="fas fa-check-circle"></i> Preferred shipment date (flexible / fixed)</li>
+                        </ul>
+                        <p style="margin-top: 40px; font-style: italic; color: var(--navy);"><i class="fas fa-clock"></i> 95% of RFQs receive pricing within 8 working hours.</p>
+                    </div>
+                    <div style="flex: 2 1 450px; background: white; padding: 50px 45px; border: 1px solid #ece5da;">
+                        <h3 style="font-size: 1.8rem; color: var(--navy); margin-bottom: 25px;">Request for quotation (RFQ)</h3>
+                        <form id="reqForm">
+                            <div class="form-group">
+                                <input type="text" placeholder="Product name / variety *" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" placeholder="Quantity (MT / FCL / kg) *" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" placeholder="Packaging (e.g. 5kg carton, 10kg mesh)">
+                            </div>
+                            <div class="form-group">
+                                <input type="text" placeholder="Destination port / country *" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" placeholder="Desired shipment period">
+                            </div>
+                            <div class="form-group">
+                                <textarea rows="4" placeholder="Additional specs: grade, size, certification needed..."></textarea>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" placeholder="Your email *" required>
+                            </div>
+                            <button type="submit" class="btn-gold"><i class="fas fa-file-invoice"></i> SUBMIT RFQ</button>
+                        </form>
+                    </div>
+                </div>
+                <!-- extra trust signal -->
+                <div style="margin-top: 50px; background: var(--navy); padding: 30px; color: white; text-align: center;">
+                    <i class="fas fa-shield-alt" style="color: var(--gold); font-size: 2.2rem;"></i>
+                    <p style="font-size: 1.2rem; margin-top: 10px;">All requirements are handled with strict confidentiality. We never share buyer data.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== FOOTER – EXTENDED INFO ===== -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-logo">AB Global Trade</div>
+                    <p style="margin: 20px 0 10px; font-size: 1.1rem;">Trust · Quality · Traceability</p>
+                    <p class="footer-small"><i class="fas fa-map-pin"></i> HO: Pune, India | Packhouses: Nashik, Mundra</p>
+                    <p class="footer-small"><i class="fas fa-certificate"></i> APEDA · FSSAI · GLOBALG.A.P. · Organic (NPOP)</p>
+                </div>
+                <div>
+                    <h4 style="color: white; font-size: 1.4rem; margin-bottom: 25px;">Company</h4>
+                    <ul style="list-style: none;">
+                        <li style="margin-bottom: 14px;"><a href="#about" style="color: #d6cfbc;">Our story</a></li>
+                        <li style="margin-bottom: 14px;"><a href="#products" style="color: #d6cfbc;">Export portfolio</a></li>
+                        <li style="margin-bottom: 14px;"><a href="#contact" style="color: #d6cfbc;">Trade desk</a></li>
+                        <li style="margin-bottom: 14px;"><a href="#requirements" style="color: #d6cfbc;">Become a buyer</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="color: white; font-size: 1.4rem; margin-bottom: 25px;">Certified exports</h4>
+                    <p style="color: #d6cfbc;"><i class="fas fa-check"></i> Mango – VHT treated</p>
+                    <p style="color: #d6cfbc;"><i class="fas fa-check"></i> Grapes – residue-free</p>
+                    <p style="color: #d6cfbc;"><i class="fas fa-check"></i> Pomegranate – EU listing</p>
+                    <p style="color: #d6cfbc;"><i class="fas fa-check"></i> Onion – fumigation certificate</p>
+                </div>
+                <div class="social">
+                    <h4 style="color: white; font-size: 1.4rem; margin-bottom: 25px;">Connect</h4>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-facebook-f"></i>
+                    <i class="fab fa-linkedin-in"></i>
+                    <p style="color: #b9b2a1; margin-top: 20px;">Instagram / FB: Coming soon</p>
+                    <p style="color: #b9b2a1; margin-top: 5px;">LinkedIn: AB Global Trade</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 AB Global Trade Exports Pvt. Ltd. – All rights reserved. Premium Indian agri‑exports, sustainably sourced.</p>
+                <p style="margin-top: 10px; font-size: 0.85rem;">This website is a trade representation. All intellectual property protected.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- PAGE SWITCHING SCRIPT (preserves history) -->
+    <script>
+        (function() {
+            const hamburger = document.getElementById('hamburgerBtn');
+            const navMenu = document.getElementById('navMenu');
+            if (hamburger) {
+                hamburger.addEventListener('click', function(e) {
+                    e.stopPropagation();
+                    navMenu.classList.toggle('show');
+                });
+            }
+
+            const sections = {
+                home: document.getElementById('home'),
+                about: document.getElementById('about'),
+                products: document.getElementById('products'),
+                contact: document.getElementById('contact'),
+                requirements: document.getElementById('requirements')
+            };
+
+            const navLinks = document.querySelectorAll('.nav-links a');
+            const footerLinks = document.querySelectorAll('footer a[href^="#"]');
+
+            function showPage(pageId) {
+                Object.values(sections).forEach(s => { if (s) s.style.display = 'none'; });
+                if (sections[pageId]) sections[pageId].style.display = 'block';
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('href').replace('#','') === pageId) link.classList.add('active');
+                });
+                if (navMenu) navMenu.classList.remove('show');
+            }
+
+            navLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const page = this.getAttribute('href').replace('#', '');
+                    showPage(page);
+                    history.pushState({page}, '', `#${page}`);
+                });
+            });
+
+            footerLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const page = this.getAttribute('href').replace('#', '');
+                    showPage(page);
+                    history.pushState({page}, '', `#${page}`);
+                });
+            });
+
+            window.addEventListener('popstate', function(e) {
+                const hash = window.location.hash.replace('#', '');
+                if (hash && sections[hash]) showPage(hash);
+                else showPage('home');
+            });
+
+            const initialHash = window.location.hash.replace('#', '');
+            showPage(initialHash && sections[initialHash] ? initialHash : 'home');
+
+            // form handlers
+            const contactForm = document.getElementById('contactForm');
+            if (contactForm) {
+                contactForm.addEventListener('submit', (e) => { e.preventDefault(); alert('Thank you for reaching out. Our trade desk will reply within 4 hours.'); });
+            }
+            const reqForm = document.getElementById('reqForm');
+            if (reqForm) {
+                reqForm.addEventListener('submit', (e) => { e.preventDefault(); alert('Your requirements have been submitted. You will receive a custom quotation within 8-12 hours.'); });
+            }
+        })();
+    </script>
+</body>
+</html>
