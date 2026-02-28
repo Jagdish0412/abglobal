@@ -3,875 +3,530 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FarmY World - Premium Green Chilli, Capsicum, Tomato, Grapes, Watermelon & Millets Exporters from Nashik, India</title>
+    <title>Global Harvest Trading LLC - International Importer & Exporter</title>
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
     <style>
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
-            font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
         }
 
         body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
             color: #333;
-            overflow-x: hidden;
+            background-color: #f9f9f9;
         }
 
-        /* Header / Top Bar */
-        .top-bar {
-            background-color: #1e3a2f;
-            color: white;
-            padding: 8px 5%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-            font-size: 14px;
-        }
-        .contact-info-top span {
-            margin-right: 20px;
-        }
-        .contact-info-top i {
-            margin-right: 5px;
-            color: #f5b342;
-        }
-        .enquiry-btn-top {
-            background-color: #f5b342;
-            color: #1e3a2f;
-            padding: 5px 20px;
-            border-radius: 5px;
-            font-weight: 600;
-            text-decoration: none;
-            transition: 0.3s;
-        }
-        .enquiry-btn-top:hover {
-            background-color: white;
-            color: #1e3a2f;
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
         }
 
-        /* Navigation */
-        .navbar {
-            background: white;
-            padding: 15px 5%;
-            box-shadow: 0 2px 15px rgba(0,0,0,0.1);
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
+        /* Header & Navigation */
+        header {
+            background-color: #fff;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
             position: sticky;
             top: 0;
-            z-index: 1000;
+            z-index: 100;
         }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+        }
+
         .logo {
-            font-size: 28px;
+            font-size: 1.8rem;
             font-weight: 700;
-            color: #1e3a2f;
+            color: #2c5f2d;
         }
         .logo span {
-            color: #f5b342;
+            color: #ffa500;
+            font-size: 1rem;
+            display: block;
+            font-weight: 400;
+            letter-spacing: 1px;
         }
+
         .nav-links {
             display: flex;
-            gap: 30px;
             list-style: none;
         }
+
+        .nav-links li {
+            margin-left: 30px;
+        }
+
         .nav-links a {
             text-decoration: none;
-            color: #1e3a2f;
+            color: #333;
             font-weight: 500;
-            transition: 0.3s;
+            transition: color 0.3s ease;
         }
+
         .nav-links a:hover {
-            color: #f5b342;
-        }
-        .menu-toggle {
-            display: none;
-            font-size: 24px;
-            cursor: pointer;
-            color: #1e3a2f;
+            color: #2c5f2d;
         }
 
         /* Hero Section */
         .hero {
-            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
-                        url('https://images.pexels.com/photos/1132047/pexels-photo-1132047.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2');
-            background-size: cover;
-            background-position: center;
-            height: 600px;
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1590779033100-9f60a05a013d?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80') center/cover no-repeat;
+            color: #fff;
+            height: 500px;
             display: flex;
             align-items: center;
-            justify-content: center;
             text-align: center;
-            color: white;
         }
+
         .hero-content h1 {
-            font-size: 48px;
+            font-size: 3.2rem;
             margin-bottom: 20px;
-            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+            text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
         }
+
         .hero-content p {
-            font-size: 20px;
-            margin-bottom: 30px;
+            font-size: 1.2rem;
             max-width: 700px;
-            text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+            margin: 0 auto 30px;
         }
-        .hero-btn {
-            background-color: #f5b342;
-            color: #1e3a2f;
-            padding: 12px 35px;
-            border-radius: 50px;
+
+        .btn {
+            display: inline-block;
+            background-color: #ffa500;
+            color: #333;
+            padding: 12px 30px;
             text-decoration: none;
             font-weight: 600;
-            font-size: 18px;
-            transition: 0.3s;
-            display: inline-block;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            border-radius: 5px;
+            transition: background-color 0.3s ease, transform 0.2s ease;
         }
-        .hero-btn:hover {
-            background-color: white;
-            color: #1e3a2f;
-            transform: translateY(-3px);
-            box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+
+        .btn:hover {
+            background-color: #e69500;
+            transform: scale(1.05);
         }
 
         /* About Section */
-        .about-section {
-            padding: 80px 5%;
-            background-color: #f9f9f9;
-        }
-        .section-title {
-            text-align: center;
-            font-size: 36px;
-            color: #1e3a2f;
-            margin-bottom: 50px;
-        }
-        .section-title span {
-            color: #f5b342;
-        }
-        .about-content {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 50px;
-            align-items: center;
-        }
-        .about-text h3 {
-            font-size: 28px;
-            color: #1e3a2f;
-            margin-bottom: 20px;
-        }
-        .about-text p {
-            color: #555;
-            line-height: 1.8;
-            margin-bottom: 20px;
-        }
-        .about-image img {
-            width: 100%;
-            border-radius: 10px;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
-        }
-        .read-more-btn {
-            display: inline-block;
-            background-color: #1e3a2f;
-            color: white;
-            padding: 10px 25px;
-            border-radius: 5px;
-            text-decoration: none;
-            font-weight: 500;
-            margin-top: 10px;
-            transition: 0.3s;
-        }
-        .read-more-btn:hover {
-            background-color: #f5b342;
-            color: #1e3a2f;
+        .about {
+            padding: 70px 0;
+            background-color: #fff;
         }
 
-        /* Features Section */
-        .features-section {
-            padding: 80px 5%;
-            background: white;
-        }
-        .section-subtitle {
+        .section-title {
             text-align: center;
-            max-width: 800px;
-            margin: -20px auto 50px;
-            color: #666;
-            font-size: 18px;
-            line-height: 1.6;
-        }
-        .features-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
-            gap: 30px;
-            margin-top: 20px;
-        }
-        .feature-card {
-            background: #f9f9f9;
-            padding: 40px 30px;
-            border-radius: 10px;
-            text-align: left;
-            transition: 0.3s;
-            border: 1px solid #eee;
-            position: relative;
-            overflow: hidden;
-        }
-        .feature-card:hover {
-            transform: translateY(-10px);
-            box-shadow: 0 15px 40px rgba(0,0,0,0.1);
-            border-color: #f5b342;
-        }
-        .feature-card::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 5px;
-            height: 100%;
-            background: #f5b342;
-            opacity: 0;
-            transition: 0.3s;
-        }
-        .feature-card:hover::before {
-            opacity: 1;
-        }
-        .feature-icon {
-            font-size: 48px;
-            color: #f5b342;
+            font-size: 2.5rem;
             margin-bottom: 20px;
+            color: #2c5f2d;
+            position: relative;
         }
-        .feature-card h3 {
-            color: #1e3a2f;
-            margin-bottom: 15px;
-            font-size: 24px;
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background-color: #ffa500;
+            margin: 15px auto 0;
         }
-        .feature-card p {
-            color: #666;
-            line-height: 1.6;
-            margin-bottom: 15px;
-        }
-        .feature-list {
-            list-style: none;
-            margin-top: 20px;
-        }
-        .feature-list li {
-            margin-bottom: 12px;
+
+        .about-content {
             display: flex;
+            gap: 50px;
             align-items: center;
-            gap: 10px;
+            margin-top: 40px;
+        }
+
+        .about-text {
+            flex: 2;
+        }
+        .about-text p {
+            margin-bottom: 20px;
+            font-size: 1.1rem;
             color: #555;
         }
-        .feature-list li::before {
-            content: "✓";
-            color: #f5b342;
-            font-weight: bold;
-            font-size: 18px;
+
+        .about-stats {
+            flex: 1;
+            background-color: #f0f7f0;
+            padding: 30px;
+            border-radius: 8px;
+            text-align: center;
         }
-        .feature-badge {
-            display: inline-block;
-            background: #f5b342;
-            color: #1e3a2f;
-            padding: 5px 15px;
-            border-radius: 50px;
-            font-size: 14px;
+
+        .stat-item {
+            margin-bottom: 25px;
+        }
+        .stat-item i {
+            font-size: 2.5rem;
+            color: #2c5f2d;
+        }
+        .stat-item h3 {
+            font-size: 2rem;
+            color: #ffa500;
+        }
+        .stat-item p {
             font-weight: 600;
-            margin-bottom: 15px;
+            color: #333;
         }
 
         /* Products Section */
-        .products-section {
-            padding: 80px 5%;
-            background: linear-gradient(135deg, #f9f9f9 0%, #fff 100%);
-        }
-        .products-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 25px;
-            margin-top: 40px;
-        }
-        .product-card {
-            background: white;
-            border-radius: 10px;
-            overflow: hidden;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
-            transition: 0.3s;
-            text-align: center;
-            border: 1px solid #f0f0f0;
-        }
-        .product-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
-        }
-        .product-image {
-            height: 200px;
-            background-size: cover;
-            background-position: center;
-            transition: 0.5s;
-        }
-        .product-card:hover .product-image {
-            transform: scale(1.05);
-        }
-        .product-info {
-            padding: 20px;
-        }
-        .product-info h3 {
-            color: #1e3a2f;
-            margin-bottom: 5px;
-            font-size: 18px;
-        }
-        .product-info p {
-            color: #f5b342;
-            font-weight: 600;
-            font-size: 14px;
+        .products {
+            padding: 70px 0;
+            background-color: #f4f4f4;
         }
 
-        /* Contact Section */
-        .contact-section {
-            padding: 80px 5%;
-            background-color: #1e3a2f;
-            color: white;
-        }
-        .contact-container {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 50px;
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-        .contact-info h3 {
-            font-size: 28px;
-            margin-bottom: 20px;
-            color: #f5b342;
-        }
-        .contact-details {
-            margin: 30px 0;
-        }
-        .contact-details p {
-            margin: 15px 0;
-            display: flex;
-            align-items: center;
-            gap: 15px;
-        }
-        .contact-form {
-            background: white;
-            padding: 30px;
-            border-radius: 10px;
-        }
-        .contact-form h3 {
-            color: #1e3a2f;
-            margin-bottom: 20px;
-        }
-        .contact-form input,
-        .contact-form textarea {
-            width: 100%;
-            padding: 12px;
-            margin-bottom: 15px;
-            border: 1px solid #ddd;
-            border-radius: 5px;
-        }
-        .contact-form button {
-            background-color: #f5b342;
-            color: #1e3a2f;
-            padding: 12px 30px;
-            border: none;
-            border-radius: 5px;
-            font-weight: 600;
-            cursor: pointer;
-            transition: 0.3s;
-            width: 100%;
-        }
-        .contact-form button:hover {
-            background-color: #1e3a2f;
-            color: white;
-        }
-
-        /* Footer */
-        .footer {
-            background: #0f2a21;
-            color: white;
-            padding: 50px 5% 20px;
-        }
-        .footer-content {
+        .product-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
             gap: 30px;
-            margin-bottom: 30px;
-        }
-        .footer-section h3 {
-            color: #f5b342;
-            margin-bottom: 20px;
-        }
-        .footer-section ul {
-            list-style: none;
-        }
-        .footer-section ul li {
-            margin-bottom: 10px;
-        }
-        .footer-section a {
-            color: #ddd;
-            text-decoration: none;
-            transition: 0.3s;
-        }
-        .footer-section a:hover {
-            color: #f5b342;
-        }
-        .copyright {
-            text-align: center;
-            padding-top: 20px;
-            border-top: 1px solid #2a4a3a;
-            color: #aaa;
+            margin-top: 40px;
         }
 
-        /* Responsive */
+        .product-card {
+            background-color: #fff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            text-align: center;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        
+        .product-card:hover img {
+            transform: scale(1.05);
+        }
+
+        .product-card h3 {
+            color: #2c5f2d;
+            margin: 15px 0 10px;
+            font-size: 1.3rem;
+        }
+
+        .product-card p {
+            padding: 0 15px 20px;
+            color: #666;
+            font-size: 0.95rem;
+        }
+
+        /* Countries Section */
+        .countries {
+            padding: 70px 0;
+            background-color: #fff;
+            text-align: center;
+        }
+
+        .country-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .country-item {
+            background-color: #f0f7f0;
+            padding: 15px 25px;
+            border-radius: 40px;
+            font-weight: 600;
+            color: #2c5f2d;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.05);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .country-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+            background-color: #e0f0e0;
+        }
+        
+        .country-item i {
+            color: #ffa500;
+        }
+
+        /* Contact Section */
+        .contact {
+            padding: 70px 0;
+            background: linear-gradient(rgba(44, 95, 45, 0.9), rgba(44, 95, 45, 0.95)), url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80') center/cover no-repeat;
+            color: #fff;
+            text-align: center;
+        }
+
+        .contact h2 {
+            color: #fff;
+        }
+        .contact h2::after {
+            background-color: #ffa500;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+            flex-wrap: wrap;
+            margin: 50px 0 30px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 15px 25px;
+            background-color: rgba(255,255,255,0.1);
+            border-radius: 50px;
+            transition: background-color 0.3s ease;
+        }
+        
+        .contact-item:hover {
+            background-color: rgba(255,255,255,0.2);
+        }
+        
+        .contact-item i {
+            font-size: 2rem;
+            color: #ffa500;
+        }
+        .contact-item p {
+            font-size: 1.1rem;
+        }
+        .contact-item a {
+            color: #fff;
+            text-decoration: none;
+        }
+        .contact-item a:hover {
+            text-decoration: underline;
+            color: #ffa500;
+        }
+
+        footer {
+            background-color: #222;
+            color: #aaa;
+            text-align: center;
+            padding: 20px 0;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Design */
         @media (max-width: 768px) {
             .nav-links {
-                display: none;
+                flex-direction: column;
                 position: absolute;
-                top: 100%;
+                top: 70px;
                 left: 0;
                 width: 100%;
-                background: white;
-                flex-direction: column;
+                background-color: #fff;
                 padding: 20px;
-                text-align: center;
-                box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+                box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+                display: none;
             }
             .nav-links.active {
                 display: flex;
             }
+            .nav-links li {
+                margin: 10px 0;
+            }
+            .menu-toggle {
+                display: block;
+                font-size: 1.5rem;
+                cursor: pointer;
+            }
+            .hero-content h1 {
+                font-size: 2.2rem;
+            }
+            .about-content {
+                flex-direction: column;
+            }
+        }
+        /* Simple mobile menu toggle - would need a tiny bit of JS for full functionality, but keeping this example pure HTML/CSS for simplicity, we'll show the menu as a row on mobile as a fallback */
+        .menu-toggle {
+            display: none;
+        }
+        @media (max-width: 768px) {
             .menu-toggle {
                 display: block;
             }
-            .about-content,
-            .contact-container {
-                grid-template-columns: 1fr;
+            .nav-links {
+                display: none; /* Hidden by default, you'd add a toggle with JS */
             }
-            .hero-content h1 {
-                font-size: 36px;
+            /* For demo without JS, we'll make it a column that's always visible on mobile - adjust as needed */
+            nav {
+                flex-wrap: wrap;
             }
-            .top-bar {
-                flex-direction: column;
-                gap: 10px;
-                text-align: center;
+            .nav-links {
+                display: flex;
+                flex-direction: row;
+                flex-wrap: wrap;
+                justify-content: center;
+                position: static;
+                box-shadow: none;
+                padding: 10px 0 0;
+            }
+            .nav-links li {
+                margin: 5px 10px;
             }
         }
     </style>
 </head>
 <body>
-    <!-- Top Bar -->
-    <div class="top-bar">
-        <div class="contact-info-top">
-            <span>📞 +91-7058936150</span>
-            <span>✉️ info@farmyworld.com</span>
-            <span>📍 Nashik, Maharashtra, India</span>
-        </div>
-        <a href="#contact" class="enquiry-btn-top">Enquire Now</a>
-    </div>
-
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="logo">Farm<span>Y</span> World</div>
-        <div class="menu-toggle">☰</div>
-        <ul class="nav-links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About Us</a></li>
-            <li><a href="#features">Features</a></li>
-            <li><a href="#products">Products</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav>
-
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-content">
-            <h1>From Indian Farms to Global Markets</h1>
-            <p>Premium Quality Green Chilli, Capsicum, Tomato, Grapes, Watermelon, Papaya, Millets, Drumsticks, Dry Fruits & More</p>
-            <a href="#contact" class="hero-btn">Get Export Quote</a>
-        </div>
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="about-section">
-        <h2 class="section-title">About <span>FarmY World</span></h2>
-        <div class="about-content">
-            <div class="about-text">
-                <h3>Farmer Producer Company Ltd. – Empowering Farmers, Enriching Rural Lives</h3>
-                <p>At "FarmY World Farmer Producer Company Ltd.", we are committed to transforming agriculture into a sustainable and rewarding venture. Our mission is to ensure farmers' prosperity, sustainable growth, employment generation, and rural development.</p>
-                <p>We work hand-in-hand with farmers, providing them access to modern practices, better markets, fair pricing, and new opportunities for growth. By uniting tradition with innovation, we create pathways for inclusive development and long-term sustainability.</p>
-                <a href="#" class="read-more-btn">Read More</a>
-            </div>
-            <div class="about-image">
-                <img src="https://images.pexels.com/photos/2255801/pexels-photo-2255801.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Farmers in field">
-            </div>
-        </div>
-    </section>
-
-    <!-- Features Section -->
-    <section id="features" class="features-section">
-        <h2 class="section-title">Our <span>Features</span></h2>
-        <p class="section-subtitle">Delivering Purity, Sustainability & Premium Quality Across the Globe with 10+ Years of Export Excellence</p>
-        
-        <div class="features-grid">
-            <!-- Feature 1: Farm-Fresh Produce -->
-            <div class="feature-card">
-                <div class="feature-badge">Quality Assured</div>
-                <div class="feature-icon">🌾</div>
-                <h3>Farm-Fresh Produce</h3>
-                <p>We deliver premium agricultural products sourced directly from partner farmers across Maharashtra, ensuring maximum freshness and quality.</p>
-                <ul class="feature-list">
-                    <li>Direct from farm to export – no middlemen</li>
-                    <li>Harvested at peak ripeness for best flavor</li>
-                    <li>Cold chain maintained throughout transit</li>
-                    <li>Daily freshness checks by quality experts</li>
-                    <li>Traceable sourcing from 500+ local farmers</li>
-                </ul>
-            </div>
-
-            <!-- Feature 2: Sustainable & Ethical -->
-            <div class="feature-card">
-                <div class="feature-badge">Eco-Friendly</div>
-                <div class="feature-icon">🌍</div>
-                <h3>Sustainable & Ethical</h3>
-                <p>We promote fair pricing, eco-friendly farming, and rural development by empowering farmers through innovation and long-term partnerships.</p>
-                <ul class="feature-list">
-                    <li>Fair trade practices with minimum price guarantee</li>
-                    <li>Organic farming training for partner farmers</li>
-                    <li>Water conservation and soil health programs</li>
-                    <li>Women empowerment in rural communities</li>
-                    <li>Carbon-neutral packaging initiatives</li>
-                </ul>
-            </div>
-
-            <!-- Feature 3: Global Exports -->
-            <div class="feature-card">
-                <div class="feature-badge">Worldwide Shipping</div>
-                <div class="feature-icon">📦</div>
-                <h3>Global Exports</h3>
-                <p>Exporting premium agricultural products to 25+ countries worldwide with strict quality control and timely delivery guaranteed.</p>
-                <ul class="feature-list">
-                    <li>Exporting to UAE, UK, USA, Canada, Singapore</li>
-                    <li>IQF and cold storage facilities available</li>
-                    <li>Customs clearance and documentation handled</li>
-                    <li>Air and sea freight options with tracking</li>
-                    <li>Bulk orders from 1 ton to container loads</li>
-                </ul>
-            </div>
-
-            <!-- Feature 4: Quality Certification -->
-            <div class="feature-card">
-                <div class="feature-badge">Certified</div>
-                <div class="feature-icon">✅</div>
-                <h3>Quality Certifications</h3>
-                <p>Our products meet international quality standards with rigorous testing and certification processes.</p>
-                <ul class="feature-list">
-                    <li>ISO 22000:2018 Food Safety Certified</li>
-                    <li>APEDA & GLOBALG.A.P. registered exporter</li>
-                    <li>FSSAI approved processing facilities</li>
-                    <li>Regular lab testing for pesticide residues</li>
-                    <li>Phytosanitary certifications for all shipments</li>
-                </ul>
-            </div>
-
-            <!-- Feature 5: Modern Infrastructure -->
-            <div class="feature-card">
-                <div class="feature-badge">State-of-the-Art</div>
-                <div class="feature-icon">🏭</div>
-                <h3>Modern Infrastructure</h3>
-                <p>We invest in modern processing, grading, and packaging facilities to maintain product quality from farm to port.</p>
-                <ul class="feature-list">
-                    <li>Automated grading and sorting lines</li>
-                    <li>Temperature-controlled warehouses</li>
-                    <li>Vacuum packaging for extended shelf life</li>
-                    <li>Ripening chambers for consistent quality</li>
-                    <li>Laboratory for in-house quality testing</li>
-                </ul>
-            </div>
-
-            <!-- Feature 6: Farmer Support -->
-            <div class="feature-card">
-                <div class="feature-badge">Empowering 500+ Farmers</div>
-                <div class="feature-icon">👨‍🌾</div>
-                <h3>Farmer Support Programs</h3>
-                <p>We provide comprehensive support to our partner farmers to improve yield, quality, and sustainability.</p>
-                <ul class="feature-list">
-                    <li>Free agricultural extension services</li>
-                    <li>High-quality seeds and inputs at cost price</li>
-                    <li>Technical training on modern farming</li>
-                    <li>Weather advisory and crop insurance</li>
-                    <li>Direct market access with fair pricing</li>
-                </ul>
-            </div>
-        </div>
-    </section>
-
-    <!-- Products Section - Updated with Drumsticks instead of Moringa -->
-    <section id="products" class="products-section">
-        <h2 class="section-title">Our <span>Premium Products</span></h2>
-        <div class="products-grid">
-            <!-- Green Chilli -->
-            <div class="product-card">
-                <div class="product-image" style="background-image: url('https://images.pexels.com/photos/668866/pexels-photo-668866.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2')"></div>
-                <div class="product-info">
-                    <h3>Green Chilli</h3>
-                    <p>Hot & Spicy • Premium Grade</p>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    Global Harvest Trading LLC
+                    <span>Import · Export · Distribution</span>
                 </div>
-            </div>
-
-            <!-- Capsicum (Bell Pepper) -->
-            <div class="product-card">
-                <div class="product-image" style="background-image: url('https://images.pexels.com/photos/6829092/pexels-photo-6829092.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2')"></div>
-                <div class="product-info">
-                    <h3>Capsicum</h3>
-                    <p>Fresh & Crunchy • Mixed Colors</p>
-                </div>
-            </div>
-
-            <!-- Tomato -->
-            <div class="product-card">
-                <div class="product-image" style="background-image: url('https://images.pexels.com/photos/1327838/pexels-photo-1327838.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2')"></div>
-                <div class="product-info">
-                    <h3>Tomato</h3>
-                    <p>Farm Fresh • Rich Red</p>
-                </div>
-            </div>
-
-            <!-- Green Grapes -->
-            <div class="product-card">
-                <div class="product-image" style="background-image: url('https://images.pexels.com/photos/70862/pexels-photo-70862.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2')"></div>
-                <div class="product-info">
-                    <h3>Green Grapes</h3>
-                    <p>Sweet & Juicy • Seedless</p>
-                </div>
-            </div>
-
-            <!-- Watermelon -->
-            <div class="product-card">
-                <div class="product-image" style="background-image: url('https://images.pexels.com/photos/5946081/pexels-photo-5946081.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2')"></div>
-                <div class="product-info">
-                    <h3>Watermelon</h3>
-                    <p>Premium Export Quality • Sweet Red</p>
-                </div>
-            </div>
-
-            <!-- Papaya -->
-            <div class="product-card">
-                <div class="product-image" style="background-image: url('https://images.pexels.com/photos/41120/papaya-fruit-vitamins-vegetables-41120.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2')"></div>
-                <div class="product-info">
-                    <h3>Papaya</h3>
-                    <p>Fresh & Ripe • Rich in Vitamins</p>
-                </div>
-            </div>
-
-            <!-- Pearl Millet (Bajra) -->
-            <div class="product-card">
-                <div class="product-image" style="background-image: url('https://images.pexels.com/photos/6015308/pexels-photo-6015308.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2')"></div>
-                <div class="product-info">
-                    <h3>Pearl Millet</h3>
-                    <p>Bajra • Premium Quality Grains</p>
-                </div>
-            </div>
-
-            <!-- Barnyard Millet -->
-            <div class="product-card">
-                <div class="product-image" style="background-image: url('https://images.pexels.com/photos/6015310/pexels-photo-6015310.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2')"></div>
-                <div class="product-info">
-                    <h3>Barnyard Millet</h3>
-                    <p>Organic • Gluten-Free Grain</p>
-                </div>
-            </div>
-
-            <!-- DRUMSTICKS (Moringa Pods) - REPLACED Moringa Powder -->
-            <div class="product-card">
-                <div class="product-image" style="background-image: url('https://images.pexels.com/photos/6015305/pexels-photo-6015305.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2')"></div>
-                <div class="product-info">
-                    <h3>Drumsticks</h3>
-                    <p>Fresh Moringa Pods • Tender & Nutritious</p>
-                </div>
-            </div>
-
-            <!-- DRUMSTICKS (Fresh) - ADDED second drumstick product -->
-            <div class="product-card">
-                <div class="product-image" style="background-image: url('https://images.pexels.com/photos/6015304/pexels-photo-6015304.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2')"></div>
-                <div class="product-info">
-                    <h3>Fresh Drumsticks</h3>
-                    <p>Farm Fresh • Export Quality</p>
-                </div>
-            </div>
-
-            <!-- Pistachios -->
-            <div class="product-card">
-                <div class="product-image" style="background-image: url('https://images.pexels.com/photos/57042/pexels-photo-57042.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2')"></div>
-                <div class="product-info">
-                    <h3>Pistachios</h3>
-                    <p>Premium Dry Fruits • Open Shell</p>
-                </div>
-            </div>
-
-            <!-- Almonds -->
-            <div class="product-card">
-                <div class="product-image" style="background-image: url('https://images.pexels.com/photos/416620/pexels-photo-416620.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2')"></div>
-                <div class="product-info">
-                    <h3>Almonds</h3>
-                    <p>California & Mamra Varieties</p>
-                </div>
-            </div>
-
-            <!-- Walnuts -->
-            <div class="product-card">
-                <div class="product-image" style="background-image: url('https://images.pexels.com/photos/416607/pexels-photo-416607.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2')"></div>
-                <div class="product-info">
-                    <h3>Walnuts</h3>
-                    <p>Premium Quality • Light Kernels</p>
-                </div>
-            </div>
-
-            <!-- Turmeric Powder -->
-            <div class="product-card">
-                <div class="product-image" style="background-image: url('https://images.pexels.com/photos/4192806/pexels-photo-4192806.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2')"></div>
-                <div class="product-info">
-                    <h3>Turmeric Powder</h3>
-                    <p>Pure • High Curcumin Content</p>
-                </div>
-            </div>
-
-            <!-- Fenugreek Seeds -->
-            <div class="product-card">
-                <div class="product-image" style="background-image: url('https://images.pexels.com/photos/6071870/pexels-photo-6071870.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2')"></div>
-                <div class="product-info">
-                    <h3>Fenugreek Seeds</h3>
-                    <p>Methi • Premium Quality</p>
-                </div>
-            </div>
-
-            <!-- Mango Pulp -->
-            <div class="product-card">
-                <div class="product-image" style="background-image: url('https://images.pexels.com/photos/5946609/pexels-photo-5946609.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2')"></div>
-                <div class="product-info">
-                    <h3>Mango Pulp</h3>
-                    <p>Alphonso • Rich & Creamy</p>
-                </div>
-            </div>
-
-            <!-- Dehydrated Onion -->
-            <div class="product-card">
-                <div class="product-image" style="background-image: url('https://images.pexels.com/photos/5946604/pexels-photo-5946604.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2')"></div>
-                <div class="product-info">
-                    <h3>Dehydrated Onion</h3>
-                    <p>Flakes & Powder • Processed</p>
-                </div>
-            </div>
-
-            <!-- Dehydrated Potato Flakes -->
-            <div class="product-card">
-                <div class="product-image" style="background-image: url('https://images.pexels.com/photos/5946603/pexels-photo-5946603.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2')"></div>
-                <div class="product-info">
-                    <h3>Potato Flakes</h3>
-                    <p>Dehydrated • Instant Mashed</p>
-                </div>
-            </div>
-
-            <!-- Wheat -->
-            <div class="product-card">
-                <div class="product-image" style="background-image: url('https://images.pexels.com/photos/162799/agriculture-wheat-field-agriculture-wheat-162799.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2')"></div>
-                <div class="product-info">
-                    <h3>Wheat</h3>
-                    <p>Premium Quality • Sharbati Variety</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact-section">
-        <h2 class="section-title" style="color: white;">Get In <span style="color: #f5b342;">Touch</span></h2>
-        <div class="contact-container">
-            <div class="contact-info">
-                <h3>Let's Discuss Your Export Requirements</h3>
-                <p>We are leading exporters of premium agricultural products from Nashik, Maharashtra, India. Contact us for bulk orders, competitive pricing, and worldwide shipping.</p>
-                <div class="contact-details">
-                    <p>📍 FarmY World House, Nashik, Maharashtra, India - 422001</p>
-                    <p>📞 +91-7058936150</p>
-                    <p>✉️ exports@farmyworld.com</p>
-                    <p>🌐 www.farmyworld.com</p>
-                </div>
-            </div>
-            <form class="contact-form">
-                <h3>Send Enquiry</h3>
-                <input type="text" placeholder="Your Name" required>
-                <input type="email" placeholder="Email Address" required>
-                <input type="text" placeholder="Company Name">
-                <input type="text" placeholder="Country">
-                <textarea placeholder="Your Requirements (Product, Quantity, etc.)" rows="5" required></textarea>
-                <button type="submit">Submit Enquiry</button>
-            </form>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="footer-content">
-            <div class="footer-section">
-                <h3>FarmY World</h3>
-                <p>Farmer Producer Company Ltd. – Empowering Farmers, Enriching Rural Lives through premium agricultural exports.</p>
-            </div>
-            <div class="footer-section">
-                <h3>Quick Links</h3>
-                <ul>
+                <ul class="nav-links">
                     <li><a href="#home">Home</a></li>
-                    <li><a href="#about">About Us</a></li>
-                    <li><a href="#features">Features</a></li>
+                    <li><a href="#about">About</a></li>
                     <li><a href="#products">Products</a></li>
                     <li><a href="#contact">Contact</a></li>
                 </ul>
-            </div>
-            <div class="footer-section">
-                <h3>Our Products</h3>
-                <ul>
-                    <li><a href="#">Fresh Vegetables</a></li>
-                    <li><a href="#">Fresh Fruits</a></li>
-                    <li><a href="#">Millets & Grains</a></li>
-                    <li><a href="#">Drumsticks</a></li>
-                    <li><a href="#">Dry Fruits & Spices</a></li>
-                    <li><a href="#">Dehydrated Products</a></li>
-                </ul>
-            </div>
-            <div class="footer-section">
-                <h3>Follow Us</h3>
-                <p>📘 Facebook</p>
-                <p>🐦 Twitter</p>
-                <p>📷 Instagram</p>
-                <p>💼 LinkedIn</p>
-            </div>
+                <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+            </nav>
         </div>
-        <div class="copyright">
-            <p>© 2026 FarmY World Farmer Producer Company Ltd. | All Rights Reserved | Best Green Chilli, Capsicum, Tomato, Grapes, Watermelon, Papaya, Millets, Drumsticks, Dry Fruits Exporters in Nashik, India</p>
+    </header>
+
+    <main>
+        <!-- Home/Hero Section -->
+        <section id="home" class="hero">
+            <div class="container hero-content">
+                <h1>Premium Quality Products<br>From Dubai to the World</h1>
+                <p>Sourcing the finest rice, flour, grains, fruits, vegetables, and spices from 12+ countries. Your trusted partner in global trade.</p>
+                <a href="#contact" class="btn">Get a Quote</a>
+            </div>
+        </section>
+
+        <!-- About Section (based on URL content) -->
+        <section id="about" class="about">
+            <div class="container">
+                <h2 class="section-title">Welcome to Global Harvest Trading LLC</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>To meet the frequent needs of our provided range of products, Global Harvest Trading has fulfilled client expectations by importing & exporting a defect-free range of Rice, Flour, Grains, Fruits & Vegetables, and Spices from 12+ countries.</p>
+                        <p>In our journey, we have expanded our market to India, Gulf Countries, South East Asia, Europe, and Africa. We provide the most superior quality products at very reasonable prices, assuring value for money. Manufactured using high-grade techniques to grow these products, our offerings have gained a good reputation in the domains of purity, taste, and hygiene.</p>
+                        <p>Our ability to maintain strong relationships with our clients, fulfilling their needs and anticipating future requirements, ensures our continuity and achieves client satisfaction within the stipulated frame.</p>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <i class="fas fa-globe-asia"></i>
+                            <h3>12+</h3>
+                            <p>Countries Sourced From</p>
+                        </div>
+                        <div class="stat-item">
+                            <i class="fas fa-truck"></i>
+                            <h3>4</h3>
+                            <p>Continents Served</p>
+                        </div>
+                        <div class="stat-item">
+                            <i class="fas fa-leaf"></i>
+                            <h3>100%</h3>
+                            <p>Commitment to Quality</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products Section (matching #products-section from URL) -->
+        <section id="products" class="products">
+            <div class="container">
+                <h2 class="section-title">Our Premium Products</h2>
+                <div class="product-grid">
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?ixlib=rb-4.0.3&auto=format&fit=crop&w=870&q=80" alt="Premium Rice">
+                        <h3>Rice</h3>
+                        <p>High-quality Basmati and non-Basmati rice varieties, sourced for aroma and taste.</p>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Fresh Fruits">
+                        <h3>Fruits</h3>
+                        <p>Fresh, farm-sourced fruits handled with care to maintain natural goodness and flavor.</p>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1597362921503-124c102b6e20?ixlib=rb-4.0.3&auto=format&fit=crop&w=870&q=80" alt="Fresh Vegetables">
+                        <h3>Vegetables</h3>
+                        <p>Crisp, nutritious vegetables sourced directly from farms for maximum freshness.</p>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?ixlib=rb-4.0.3&auto=format&fit=crop&w=880&q=80" alt="Spices">
+                        <h3>Spices</h3>
+                        <p>Aromatic and pure spices that bring authentic flavor to every dish.</p>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1574323347407-f5e1c6e40e9a?ixlib=rb-4.0.3&auto=format&fit=crop&w=774&q=80" alt="Assorted Grains">
+                        <h3>Grains</h3>
+                        <p>Nutritious grains including wheat, barley, and millet for diverse culinary needs.</p>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?ixlib=rb-4.0.3&auto=format&fit=crop&w=872&q=80" alt="Flour">
+                        <h3>Flour</h3>
+                        <p>Finely milled flour perfect for baking and traditional cooking applications.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Countries We Operate In (based on text: India, Gulf, SE Asia, Europe, Africa) -->
+        <section class="countries">
+            <div class="container">
+                <h2 class="section-title">Our Global Reach</h2>
+                <p style="margin-bottom: 20px; font-size: 1.2rem;">Expanding markets across continents with reliable trade partnerships.</p>
+                <div class="country-list">
+                    <span class="country-item"><i class="fas fa-map-marker-alt"></i> India</span>
+                    <span class="country-item"><i class="fas fa-map-marker-alt"></i> Gulf Countries</span>
+                    <span class="country-item"><i class="fas fa-map-marker-alt"></i> South East Asia</span>
+                    <span class="country-item"><i class="fas fa-map-marker-alt"></i> Europe</span>
+                    <span class="country-item"><i class="fas fa-map-marker-alt"></i> Africa</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2 class="section-title">Connect With Us</h2>
+                <p style="margin-bottom: 30px;">Ready to discuss your import/export needs? Reach out to our team.</p>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <p><a href="tel:+971123456789">+971 1 234 56789</a></p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <p><a href="mailto:info@globalharvesttrading.com">info@globalharvesttrading.com</a></p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p>Dubai, United Arab Emirates</p>
+                    </div>
+                </div>
+                <p style="margin-top: 30px;">© 2024 Global Harvest Trading LLC. All rights reserved.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Global Harvest Trading LLC – Your Gateway to Premium Agro-Commodities.</p>
         </div>
     </footer>
-
-    <script>
-        // Mobile menu toggle
-        document.querySelector('.menu-toggle').addEventListener('click', function() {
-            document.querySelector('.nav-links').classList.toggle('active');
-        });
-
-        // Smooth scrolling for navigation links
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
-                if (target) {
-                    target.scrollIntoView({
-                        behavior: 'smooth',
-                        block: 'start'
-                    });
-                    document.querySelector('.nav-links').classList.remove('active');
-                }
-            });
-        });
-
-        // Form submission
-        document.querySelector('.contact-form').addEventListener('submit', function(e) {
-            e.preventDefault();
-            alert('Thank you for your enquiry! Our export team will contact you shortly with best prices.');
-            this.reset();
-        });
-    </script>
 </body>
 </html>
